@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luis Martínez Sánchez · Economía y Ciencia Política</title>
+<meta name="description" content="Portafolio de Luis Martínez Sánchez: investigación en economía del desarrollo, ciencia política y métodos cuantitativos.">
+<style>
+  :root { --tinta:#1d2433; --suave:#5b6473; --linea:#e3e6eb; --acento:#1f5fa8; --fondo:#fbfbfc; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--tinta); background:var(--fondo); line-height:1.6; }
+  main { max-width:820px; margin:0 auto; padding:48px 24px 64px; }
+  header { display:flex; gap:24px; align-items:center; flex-wrap:wrap; }
+  header img { width:120px; height:120px; border-radius:50%; object-fit:cover; border:1px solid var(--linea); }
+  h1 { font-size:1.9rem; margin:0; line-height:1.2; }
+  .sub { color:var(--suave); margin:4px 0 10px; }
+  nav a, .chips a { display:inline-block; margin:0 10px 6px 0; font-size:.92rem; }
+  a { color:var(--acento); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  h2 { font-size:1.15rem; text-transform:uppercase; letter-spacing:.06em; border-bottom:1px solid var(--linea); padding-bottom:6px; margin-top:44px; }
+  .item { margin:14px 0; }
+  .item b { display:block; }
+  .meta { color:var(--suave); font-size:.92rem; }
+  .pendiente { color:#a0a6b0; font-size:.85rem; font-style:italic; }
+  .tags { margin-top:4px; }
+  .tags span { display:inline-block; font-size:.78rem; background:#eef2f8; color:#33465f; padding:1px 8px; border-radius:10px; margin:2px 4px 0 0; }
+  footer { margin-top:56px; color:var(--suave); font-size:.85rem; border-top:1px solid var(--linea); padding-top:14px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <img src="https://github.com/elkenbe.png" alt="Foto de Luis Martínez Sánchez">
+  <div>
+    <h1>Luis Martínez Sánchez</h1>
+    <p class="sub">Economía (PUCP) · Bachiller en Ciencia Política (UNMSM) · Métodos cuantitativos</p>
+    <nav>
+      <a href="#investigacion">Investigación</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#formacion">Formación</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#contacto">Contacto</a>
+      <a data-enlace="cv" href="#">CV (PDF)</a>
+    </nav>
+  </div>
+</header>
+
+<h2 id="sobre-mi">Sobre mí</h2>
+<p>Estudio Economía en la Pontificia Universidad Católica del Perú, en la especialidad de Métodos Cuantitativos, y soy bachiller en Ciencia Política por la Universidad Nacional Mayor de San Marcos, ambas en el tercio superior. Mi trabajo está en el cruce entre la <b>economía del desarrollo</b> y la <b>política comparada</b>: informalidad, capacidad del Estado, finanzas subnacionales y comportamiento electoral en el Perú. Trabajo con R, Stata y Python, y me interesa la inferencia causal y el uso responsable del machine learning en las ciencias sociales.</p>
+
+<h2 id="investigacion">Investigación</h2>
+
+<div class="item">
+  <b><a data-enlace="capitulo" href="#">¿Voto con precio?: La influencia de la inflación y del crecimiento económico sobre el comportamiento electoral en el periodo de segunda vuelta de las elecciones presidenciales de Perú en 2011, 2016 y 2021</a></b>
+  <span class="meta">Capítulo de libro (2026). En R. Moura y L. Granja Hernández (Orgs.), <i>América Latina ante el malestar económico del siglo XXI: Estado, instituciones y desarrollo en tiempos complejos</i>. Lemos Mídia.</span>
+</div>
+
+<div class="item">
+  <b><a data-enlace="ponencia" href="#">Ahogado en riqueza: El impacto del canon minero en el desarrollo económico de San Marcos, Áncash, 2008-2018</a></b>
+  <span class="meta">Con E. Pernia. Ponencia en el XII Congreso Latinoamericano de Ciencia Política (ALACIP), Instituto Universitário de Lisboa, Portugal, 17-20 de julio de 2024.</span>
+</div>
+
+<div class="item">
+  <b>Informalidad y crecimiento económico en el Perú: un análisis con panel departamental</b>
+  <span class="meta">Investigación en curso · Seminario de Investigación, Economía PUCP (2026). Ecuaciones simultáneas y datos de panel.</span>
+  <div class="tags"><a href="https://github.com/elkenbe/presentacion-seminario">Presentación (LaTeX)</a></div>
+</div>
+
+<div class="item">
+  <b>Recaudación tributaria de los gobiernos subnacionales en el Perú</b>
+  <span class="meta">Trabajo de curso sobre la economía peruana.</span>
+  <div class="tags"><a href="https://github.com/elkenbe/trabajo-ieep">Repositorio</a></div>
+</div>
+
+<h2 id="proyectos">Proyectos</h2>
+
+<div class="item">
+  <b><a href="https://github.com/elkenbe/scrapper-paideia">Scraper de PAIDEIA</a></b>
+  <span class="meta">Descarga automática de todos los materiales de los cursos de la plataforma PAIDEIA de la PUCP.</span>
+  <div class="tags"><span>Python</span><span>web scraping</span></div>
+</div>
+
+<div class="item">
+  <b>Servidor propio en Raspberry Pi 5</b>
+  <span class="meta">Servidor de archivos, RStudio Server para correr procesos largos desde cualquier lugar, y un flujo diario que clasifica notas personales con modelos de lenguaje locales (Ollama y paraphrase-multilingual).</span>
+  <div class="tags"><span>Linux</span><span>R</span><span>LLM locales</span></div>
+</div>
+
+<div class="item">
+  <b><a href="https://github.com/elkenbe/trabajo-de-stata">Trabajo de Stata</a> · <a href="https://github.com/elkenbe/webscrapping-ejercicio">Ejercicio de web scraping</a></b>
+  <span class="meta">Trabajos de los talleres del Q-LAB PUCP.</span>
+  <div class="tags"><span>Stata</span><span>Jupyter</span></div>
+</div>
+
+<p class="meta">Más en <a href="https://github.com/elkenbe">github.com/elkenbe</a>.</p>
+
+<h2 id="formacion">Formación</h2>
+
+<div class="item"><b>Pontificia Universidad Católica del Perú</b><span class="meta">Economía, especialidad de Métodos Cuantitativos · 2023 – actualidad · Tercio superior</span></div>
+<div class="item"><b>Universidad Nacional Mayor de San Marcos</b><span class="meta">Bachiller en Ciencia Política · 2019 – 2023 · Tercio superior (puesto 17 de 84)</span></div>
+<div class="item"><b>Diplomado en Econometría aplicada a la Investigación Económica</b><span class="meta">GEM – Colegio de Economistas de Lima y Florida Global University · 576 h</span></div>
+<div class="item"><b>Introducción a Machine Learning para las Políticas Públicas</b><span class="meta">CIES – UPC · 48 h</span></div>
+<div class="item"><b>Cursos del Q-LAB PUCP</b><span class="meta">Regresión discontinua, debiased machine learning, ML e inferencia causal, econometría estructural, transformers y LLM, Stata, web scraping y LaTeX.</span></div>
+<div class="item"><b>Idiomas</b><span class="meta">Español (nativo) · Francés C1 (Alianza Francesa) · Inglés (Británico)</span></div>
+
+<h2 id="experiencia">Experiencia</h2>
+
+<div class="item"><b>Municipalidad de Chorrillos · Gerencia de Administración Tributaria</b><span class="meta">2024 y 2026 · Análisis de la cartera de deuda tributaria, segmentación de contribuyentes y coordinación de equipos de cobranza.</span></div>
+<div class="item"><b>POLITAI (PUCP) · Comisionado de Investigación</b><span class="meta">2025 – actualidad · Columnas de opinión y productos analíticos de coyuntura.</span></div>
+<div class="item"><b>Datapolis (UNMSM) · Miembro del comité consultivo</b><span class="meta">2026 – actualidad · Taller de análisis cuantitativo.</span></div>
+<div class="item"><b>Ciudad Crítica (UNMSM) · Coordinador General</b><span class="meta">2023 · Taller de investigación sobre gestión urbana y municipal.</span></div>
+
+<h2 id="contacto">Contacto</h2>
+<p class="chips">
+  <a href="mailto:mluispaolo@gmail.com">mluispaolo@gmail.com</a>
+  <a href="https://github.com/elkenbe">GitHub</a>
+</p>
+
+<footer>Última actualización: diciembre de 2026.</footer>
+</main>
+
+<script>
+/* =====================================================================
+   ENLACES: pega aquí los enlaces de Google Drive (o cualquier URL).
+   Si un enlace queda vacío, la página muestra "enlace pendiente".
+   ===================================================================== */
+const ENLACES = {
+  cv:       "",   // PDF de tu CV
+  capitulo: "",   // capítulo de libro (Lemos Mídia, 2026)
+  ponencia: ""    // ponencia ALACIP 2024
+};
+
+document.querySelectorAll("[data-enlace]").forEach(a => {
+  const url = ENLACES[a.dataset.enlace];
+  if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; }
+  else {
+    a.removeAttribute("href");
+    a.style.color = "inherit";
+    a.insertAdjacentHTML("afterend", ' <span class="pendiente">(enlace pendiente)</span>');
+  }
+});
+</script>
+</body>
+</html>
